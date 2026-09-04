@@ -184,3 +184,16 @@ Switch(config-line)# transport input ssh
 Switch(config-line)#end
 Switch)#wr
 
+Outros comandos:
+
+no ip domain-lookup
+!
+line console 0
+exec-timeout 0 0
+logging synchronous
+history size 20
+!
+line vty 0 15
+exec-timeout 0 0
+logging synchronous
+history size 20
